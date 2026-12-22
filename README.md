@@ -105,6 +105,23 @@
 
 ## 🚀 &nbsp;Featured Projects
 
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://bbhattrix.github.io/streakly-web/"><img src="https://bbhattrix.github.io/streakly-web/icon-192.png" width="64" alt="Streakly logo"></a>
+<h3>Streakly</h3>
+<p>Build a daily habit, check in each day and watch your streak grow.</p>
+<a href="https://bbhattrix.github.io/streakly-web/"><b>Open Streakly →</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://bbhattrix.github.io/mindgate-web/"><img src="https://raw.githubusercontent.com/bbhattrix/bbhattrix/main/mindgate.svg" width="64" alt="MindGate logo"></a>
+<h3>MindGate</h3>
+<p>Track screen time, set app limits and block distractions during focus sessions.</p>
+<a href="https://bbhattrix.github.io/mindgate-web/"><b>Download MindGate for Android →</b></a>
+</td>
+</tr>
+</table>
+
 > Click a category to expand it.
 
 <details open>
